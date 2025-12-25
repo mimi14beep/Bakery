@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fresh Bakes | Order Online</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+    <header class="bakery-header">
+        <h1>Fresh Bakes Bakery</h1>
+        <p>Select your favorites and order fresh for today!</p>
+    </header>
+
+    <main class="main-container">
+        <!-- Section: Product List -->
+        <section class="product-selection">
+            <h2>Our Menu</h2>
+            <div class="product-grid">
+                <!-- Product Card 1 -->
+                <article class="card">
+                    <img src="images.unsplash.com" alt="Chocolate Cake">
+                    <div class="card-info">
+                        <h3>Artisan Chocolate Cake</h3>
+                        <p class="price">$25.00</p>
+                        <input type="number" min="0" placeholder="Qty" class="qty-input">
+                    </div>
+                </article>
+
+                <!-- Product Card 2 -->
+                <article class="card">
+                    <img src="images.unsplash.com" alt="Sourdough Bread">
+                    <div class="card-info">
+                        <h3>Sourdough Loaf</h3>
+                        <p class="price">$8.00</p>
+                        <input type="number" min="0" placeholder="Qty" class="qty-input">
+                    </div>
+                </article>
+                
+                <!-- Add more cards as needed -->
+            </div>
+        </section>
+
+        <!-- Section: Order Details -->
+        <section class="order-summary">
+            <form action="#" method="POST" class="checkout-form">
+                <h2>Your Order Details</h2>
+                <div class="input-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" required placeholder="Enter your name">
+                </div>
+                <div class="input-group">
+                    <label for="date">Pickup Date</label>
+                    <input type="date" id="date" required>
+                </div>
+                <div class="input-group">
+                    <label for="notes">Special Requests</label>
+                    <textarea id="notes" rows="4" placeholder="Allergies or custom messages..."></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Place Order Now</button>
+            </form>
+        </section>
+    </main>
+</body>
+</html>
